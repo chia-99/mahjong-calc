@@ -6,3 +6,4 @@ local.properties
 .kotlin/
 screenshots/
 *.apk
+*.zip

@@ -7,4 +7,3 @@ dependencyResolutionManagement {
 }
 rootProject.name = "MahjongCalc"
 include(":app")
-include(":novel")
